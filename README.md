@@ -12,12 +12,6 @@
 - 🔌 **API Testing:** REST API Testing (Katalon)
 - 🌱 **Version Control:** Git, GitHub
 
-
-### 📌 Featured Projects
-- 🎭 [Portfolio: Orange HRM Testing wirh Playwright using Allure report and Agentic Testing](https://github.com/syolandita/OrangeHRM-Playwright-Agentic-Testing) — Orange HRM Testing wirh Playwright using Allure report and Agentic Testing
-- 🌲 [Portfolio: Testing with Cypress](https://github.com/syolandita/Portfolio_TestingUsingCypress) — Automation testing using Cypress
-- 🎭 [Portfolio: Testing with Playwright](https://github.com/syolandita/Portfolio_TestingWithPlaywright) — Automation testing using Playwright
-
 ### 📫 Let's Connect
 - 💼 LinkedIn: https://www.linkedin.com/in/sofi-yolandita/
 
