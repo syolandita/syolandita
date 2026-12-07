@@ -20,7 +20,7 @@
 | [OrangeHRM-Playwright-Agentic-Testing](https://github.com/syolandita/OrangeHRM-Playwright-Agentic-Testing) | AI-assisted testing with Playwright MCP, with Allure reporting | Playwright, MCP, Allure |
 | [Portfolio_TestingUsingCypress](https://github.com/syolandita/Portfolio_TestingUsingCypress) | Data-driven E2E tests from Excel, positive and negative scenarios, CI | Cypress, Page Object Model, GitHub Actions |
 | [Portfolio_API-Test-Mocha-Chai](https://github.com/syolandita/Portfolio_API-Test-Mocha-Chai) | REST API testing: status codes, response bodies, CRUD flow | Mocha, Chai, Supertest |
-| [Portfolio_Automation-Using-UIPath](https://github.com/syolandita/Portfolio_Automation-Using-UIPath) | UI Testing using UIPath, Data-driven testing from excel | UIPath, VB |
+| [Portfolio_Automation-Using-UIPath](https://github.com/syolandita/Portfolio_Automation-Using-UIPath) | UI Testing using UIPath, Data-driven testing from excel | UIPath Studio, VB.Net |
 
 Each project covers a different approach on purpose: plain Playwright for the fundamentals, Allure for reporting, MCP for AI-assisted test creation, Cypress for a second UI framework, and Mocha with Chai for API testing.
 
